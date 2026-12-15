@@ -61,9 +61,12 @@ class CpiinflationData {
   num? month;
   String? category;
   num? index;
-  num? yearOverYearChange;
+  dynamic yearOverYearChange;
   num? monthOverMonthChange;
   num? threeMonthChange;
+  num? latestAvailableYearOverYear;
+  String? latestAvailableYearOverYearMonth;
+  String? yearOverYearNote;
 
   CpiinflationData({
     this.yearMonth,
@@ -74,6 +77,9 @@ class CpiinflationData {
     this.yearOverYearChange,
     this.monthOverMonthChange,
     this.threeMonthChange,
+    this.latestAvailableYearOverYear,
+    this.latestAvailableYearOverYearMonth,
+    this.yearOverYearNote,
   });
 
   factory CpiinflationData.fromJson(Map<String, dynamic> json) => CpiinflationData(
@@ -85,6 +91,9 @@ class CpiinflationData {
       yearOverYearChange: json['yearOverYearChange'],
       monthOverMonthChange: json['monthOverMonthChange'],
       threeMonthChange: json['threeMonthChange'],
+      latestAvailableYearOverYear: json['latestAvailableYearOverYear'],
+      latestAvailableYearOverYearMonth: json['latestAvailableYearOverYearMonth'],
+      yearOverYearNote: json['yearOverYearNote'],
     );
 }
 

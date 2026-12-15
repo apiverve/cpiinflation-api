@@ -1,6 +1,6 @@
 # CPI Inflation API - Dart/Flutter Client
 
-CPI Inflation provides monthly Consumer Price Index data broken down by category including food, housing, transportation, medical care, and more. Includes year-over-year and month-over-month inflation rates for each category, with three-month changes on paid plans.
+CPI Inflation provides monthly Consumer Price Index data broken down by category including core CPI (all items less food and energy), food, housing, shelter, rent, energy, transportation, medical care, and more. Includes year-over-year and month-over-month inflation rates for each category, with three-month changes on paid plans.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_cpiinflation.svg)](https://pub.dev/packages/apiverve_cpiinflation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_cpiinflation: ^1.2.7
+  apiverve_cpiinflation: ^1.2.8
 ```
 
 Then run:
@@ -53,14 +53,17 @@ void main() async {
   "status": "ok",
   "error": null,
   "data": {
-    "yearMonth": "2026-09",
+    "yearMonth": "2026-10",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "category": "food",
-    "index": 350.905,
-    "yearOverYearChange": 2.48,
-    "monthOverMonthChange": 0.14,
-    "threeMonthChange": 0.34
+    "index": 352.359,
+    "yearOverYearChange": null,
+    "monthOverMonthChange": 0.41,
+    "threeMonthChange": 0.63,
+    "latestAvailableYearOverYear": 2.48,
+    "latestAvailableYearOverYearMonth": "2026-09",
+    "yearOverYearNote": "The 12-month change is unavailable because there is no CPI index for 2025-10 (BLS did not publish October 2025 during the federal shutdown); latestAvailableYearOverYear carries the most recent month that has one"
   }
 }
 ```
