@@ -48,13 +48,22 @@ namespace APIVerve.API.CPIInflation
         public double? Index { get; set; }
 
         [JsonProperty("yearOverYearChange")]
-        public double? YearOverYearChange { get; set; }
+        public object YearOverYearChange { get; set; }
 
         [JsonProperty("monthOverMonthChange")]
         public double? MonthOverMonthChange { get; set; }
 
         [JsonProperty("threeMonthChange")]
         public double? ThreeMonthChange { get; set; }
+
+        [JsonProperty("latestAvailableYearOverYear")]
+        public double? LatestAvailableYearOverYear { get; set; }
+
+        [JsonProperty("latestAvailableYearOverYearMonth")]
+        public string LatestAvailableYearOverYearMonth { get; set; }
+
+        [JsonProperty("yearOverYearNote")]
+        public string YearOverYearNote { get; set; }
     }
 
     public partial class Premium
